@@ -1,3 +1,24 @@
 This repository is basically a mirror/backup of Jon Skeet's Dungeon Keeper Utilities and the information on Dungeon Keeper file formats he compiled on his website. In case his website ever goes down, we have all that fantastic information still available here. With that said, none of the contents that follow are mine; they are all from Jon Skeet. See his Dungeon Keeper sites.
 
 This wiki contains select pages from Jon's page; specifically those that give details on the Dungeon Keeper file formats. Others, like a page where he discusses design goals for his editor, have been omitted.
+
+- [Sound file format]
+- [Graphics file format]
+- [Quick overview] of levels, and some terminology.
+- [Formats] which are commonly used in DK.
+- Action point (.apt) files.
+- Column (.clm) files.
+- Graphics data (.dat) files.
+- Effects (?) (.eff) files.
+- Flag (?) (.flg) files.
+- Level style (.inf) files.
+- Light (?) (.lgt) files.
+- Origin (?) (.ori) files.
+- Ownership (.own) files.
+- Savegame files
+- Slab (.slb) files.
+- Thing (.tng) files.
+- Script (.txt) files.
+- Version (?) (.vsn) files.
+- Animation (.wib) files.
+- RNC Format 
