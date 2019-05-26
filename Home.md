@@ -5,7 +5,7 @@ This wiki contains select pages from Jon's page; specifically those that give de
 - [Sound file format](Sound-File-Format)
 - [Graphics file format](Graphics-File-Format)
 - [Quick overview](Quick-introduction-to-DK-levels) of levels, and some terminology.
-- [Formats] which are commonly used in DK.
+- [Formats](Formats) which are commonly used in DK.
 - Action point (.apt) files.
 - Column (.clm) files.
 - Graphics data (.dat) files.
