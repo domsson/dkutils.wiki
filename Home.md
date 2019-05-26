@@ -2,8 +2,8 @@ This repository is basically a mirror/backup of Jon Skeet's Dungeon Keeper Utili
 
 This wiki contains select pages from Jon's page; specifically those that give details on the Dungeon Keeper file formats. Others, like a page where he discusses design goals for his editor, have been omitted.
 
-- [Sound file format]
-- [Graphics file format]
+- [Sound file format](Sound-File-Format)
+- [Graphics file format](Graphics-File-Format)
 - [Quick overview](Quick-introduction-to-DK-levels) of levels, and some terminology.
 - [Formats] which are commonly used in DK.
 - Action point (.apt) files.
