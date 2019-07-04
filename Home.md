@@ -14,7 +14,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Effects](Effects-(%3F)-(.eff)-Files) (?) (.eff) files.
 - [Flag](Flag-(%3F)-(.flg)-Files) (?) (.flg) files.
 - [Level style](Level-Style-(.inf)-Files) (.inf) files.
-- Light (?) (.lgt) files.
+- [Light](Light-(%3F)-(.lgt)-Files) (?) (.lgt) files.
 - Origin (?) (.ori) files.
 - Ownership (.own) files.
 - Savegame files
