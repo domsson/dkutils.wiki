@@ -9,7 +9,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Quick overview](Quick-introduction-to-DK-levels) of levels, and some terminology.
 - [Formats](Formats) which are commonly used in DK.
 - [Action point](Action-Point-(.apt)-Files) (.apt) files.
-- Column (.clm) files.
+- [Column](Column-(.clm)-Files) (.clm) files.
 - Graphics data (.dat) files.
 - Effects (?) (.eff) files.
 - Flag (?) (.flg) files.
