@@ -4,7 +4,6 @@
 - Description: Level script which determines victory conditions, enemy keepers actions, training mode, etc.
 - Format: Text file.
 - Notes: Description of language, based on Michael Keane's excellent web page, is given below (unfinished as yet).
-- Adikted support: None. No point in me writing another text editor :) 
 
 ## Dungeon Keeper Scripting Language
 
