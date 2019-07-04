@@ -12,7 +12,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Column](Column-(.clm)-Files) (.clm) files.
 - [Graphics data](Graphics-Data-(.dat)-Files) (.dat) files.
 - [Effects](Effects-(%3F)-(.eff)-Files) (?) (.eff) files.
-- Flag (?) (.flg) files.
+- [Flag](Flag-(%3F)-(.flg)-Files) (?) (.flg) files.
 - Level style (.inf) files.
 - Light (?) (.lgt) files.
 - Origin (?) (.ori) files.
