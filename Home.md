@@ -10,7 +10,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Formats](Formats) which are commonly used in DK.
 - [Action point](Action-Point-(.apt)-Files) (.apt) files.
 - [Column](Column-(.clm)-Files) (.clm) files.
-- Graphics data (.dat) files.
+- [Graphics data](Graphics-Data-(.dat)-Files) (.dat) files.
 - Effects (?) (.eff) files.
 - Flag (?) (.flg) files.
 - Level style (.inf) files.
