@@ -1,7 +1,7 @@
 - Size: 1
 - Required?: Yes.
 - Compressed?: Never.
- -Description: Haven't tried it, but this file allegedly specifies the landscape style (making the dungeon icy, for instance).
+- Description: Haven't tried it, but this file allegedly specifies the landscape style (making the dungeon icy, for instance).
 - Format: Always 1 byte, which is a 0 for all but the following maps:
   - 01 for maps 13, 14, 15, 16, 17, 104
   - 02 for maps 9, 10
