@@ -16,7 +16,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Level style](Level-Style-(.inf)-Files) (.inf) files.
 - [Light](Light-(%3F)-(.lgt)-Files) (?) (.lgt) files.
 - [Origin](Origin-(%3F)-(.ori)-Files) (?) (.ori) files.
-- Ownership (.own) files.
+- [Ownership](Ownership-(.own)-Files) (.own) files.
 - Savegame files
 - Slab (.slb) files.
 - Thing (.tng) files.
