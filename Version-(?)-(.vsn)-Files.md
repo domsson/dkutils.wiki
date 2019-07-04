@@ -1,0 +1,6 @@
+- Size: 1
+- Required?: No.
+- Compressed?: Never.
+- Description: Possibly a versioning system, not sure.
+- Format: Single byte, 01 in every case.
+- Notes: I'm completely guessing that this is versioning - I'm only going on the filename and the single byte in each case... 
