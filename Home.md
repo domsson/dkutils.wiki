@@ -11,7 +11,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Action point](Action-Point-(.apt)-Files) (.apt) files.
 - [Column](Column-(.clm)-Files) (.clm) files.
 - [Graphics data](Graphics-Data-(.dat)-Files) (.dat) files.
-- Effects (?) (.eff) files.
+- [Effects](Effects-(%3F)-(.eff)-Files) (?) (.eff) files.
 - Flag (?) (.flg) files.
 - Level style (.inf) files.
 - Light (?) (.lgt) files.
