@@ -18,7 +18,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Origin](Origin-(%3F)-(.ori)-Files) (?) (.ori) files.
 - [Ownership](Ownership-(.own)-Files) (.own) files.
 - [Savegame](Savegame-Files) files
-- Slab (.slb) files.
+- [Slab](Slab-(.slb)-Files) (.slb) files.
 - Thing (.tng) files.
 - Script (.txt) files.
 - Version (?) (.vsn) files.
