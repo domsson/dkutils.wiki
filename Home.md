@@ -19,7 +19,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Ownership](Ownership-(.own)-Files) (.own) files.
 - [Savegame](Savegame-Files) files
 - [Slab](Slab-(.slb)-Files) (.slb) files.
-- Thing (.tng) files.
+- [Thing](Thing-(.tng)-Files) (.tng) files.
 - Script (.txt) files.
 - Version (?) (.vsn) files.
 - Animation (.wib) files.
