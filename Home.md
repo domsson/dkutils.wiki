@@ -17,7 +17,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Light](Light-(%3F)-(.lgt)-Files) (?) (.lgt) files.
 - [Origin](Origin-(%3F)-(.ori)-Files) (?) (.ori) files.
 - [Ownership](Ownership-(.own)-Files) (.own) files.
-- Savegame files
+- [Savegame](Savegame-Files) files
 - Slab (.slb) files.
 - Thing (.tng) files.
 - Script (.txt) files.
