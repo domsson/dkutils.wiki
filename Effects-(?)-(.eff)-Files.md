@@ -1,0 +1,6 @@
+- Size: 4804
+- Required?: Probably not. Present for 21/58 levels.
+- Compressed?: Never.
+- Description: Unknown.
+- Format: Always the same - first 5 bytes are C8 00 00 00 04, rest are zeros.
+- Notes: None. 
