@@ -1,0 +1,6 @@
+- Size: 65536
+- Required?: Probably not.
+- Compressed?: Always.
+- Description: Unknown.
+- Format: Always just zeros.
+- Notes: Obsolete file? 
