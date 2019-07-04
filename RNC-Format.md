@@ -1,0 +1,1 @@
+Several of the Dungeon Keeper files are compressed with Rob Northern Compression (RNC). I won't go into the details of the file format here, but there's a compressor/decompressor available in the utilities package. 
