@@ -1,0 +1,6 @@
+- Size: 65536
+- Required?: Yes.
+- Compressed?: All but the first map.
+- Description: Determine ownership of tiles.
+- Format: Subtile map format, with one byte entries.
+- Notes: I can't see why this is in subtile format when only one byte (or 3 bits, in fact) is needed per tile. 
