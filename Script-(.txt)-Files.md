@@ -262,9 +262,9 @@ These commands are in the binary but don't appear in any of the original scripts
     TIMER6  
     TIMER7  
 - Operators  
-    <=  
-    >=  
-    <   
-    >  
-    !=  
-    ==  
+  `<=`  
+  `>=`  
+  `<`   
+  `>`  
+  `!=`  
+  `==`  
