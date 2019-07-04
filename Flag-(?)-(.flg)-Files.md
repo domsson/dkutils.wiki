@@ -1,0 +1,6 @@
+- Size: 131072
+- Required?: Probably - doesn't exist for map 80.
+- Compressed?: Always
+- Description: Unknown.
+- Format: Subtile map with 2 byte entries. High byte of each entry is 0.
+- Notes: No idea what it does yet. On first map, seems to be very similar to the slab file (when you've changed the format and key) but the path to the North/North West of the dungeon heart is in the wrong place. All rooms seem to have a distinguishing byte or so in the bottom right corner. Could this be an old slab format? 
