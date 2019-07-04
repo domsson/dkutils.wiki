@@ -22,5 +22,5 @@ In case his website ever goes down, we have all that fantastic information still
 - [Thing](Thing-(.tng)-Files) (.tng) files.
 - [Script](Script-(.txt)-Files) (.txt) files.
 - [Version](Version-(%3F)-(.vsn)-Files) (?) (.vsn) files.
-- Animation (.wib) files.
+- [Animation](Animation-(.wib)-Files) (.wib) files.
 - RNC Format 
