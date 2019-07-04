@@ -23,4 +23,4 @@ In case his website ever goes down, we have all that fantastic information still
 - [Script](Script-(.txt)-Files) (.txt) files.
 - [Version](Version-(%3F)-(.vsn)-Files) (?) (.vsn) files.
 - [Animation](Animation-(.wib)-Files) (.wib) files.
-- RNC Format 
+- [RNC Format](RNC-Format)
