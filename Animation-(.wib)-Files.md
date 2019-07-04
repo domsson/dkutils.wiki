@@ -1,0 +1,9 @@
+- Size: 65536
+- Required?: Yes.
+- Compressed?: Always.
+- Description: Determines which subtiles are animated (apparently).
+- Format: Subtile map with single byte entries. Each byte is 00, 01, or 02:
+  - 00: Display the subtile without any change
+  - 01: Skew the subtile slightly (default)
+  - 02: Animate the subtile 
+- Notes: Don't think individual subtiles can be animated... putting one animated subtile in a load of non-animated ones makes no difference, AFAICT. Will check more soon. 
