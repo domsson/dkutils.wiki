@@ -13,7 +13,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Graphics data](Graphics-Data-(.dat)-Files) (.dat) files.
 - [Effects](Effects-(%3F)-(.eff)-Files) (?) (.eff) files.
 - [Flag](Flag-(%3F)-(.flg)-Files) (?) (.flg) files.
-- Level style (.inf) files.
+- [Level style](Level-Style-(.inf)-Files) (.inf) files.
 - Light (?) (.lgt) files.
 - Origin (?) (.ori) files.
 - Ownership (.own) files.
