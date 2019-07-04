@@ -24,72 +24,73 @@
 
 ## Item/decoration values
 
-Number (hex)	Item
-2	Torch
-3	Gold (500)
-4	Temple statue
-5	Dungeon heart
-6	Gold (250)
-7	Unlit torch
-8	Statue
-9	Chicken
-b	Hand of evil spell
-c	Create imp spell
-d	Must obey spell
-e	Slap spell
-f	Sight of evil spell
-10	Call to arms spell
-11	Cave in spell
-12	Heal creature spell
-13	Hold audience spell
-14	Lightning spell
-15	Speed creature spell
-16	Protect creature spell
-17	Conceal creature spell
-1a	Anvil
-1b	Prison bar
-1c	Candlestick+candle
-1d	Gravestone
-1e	Statue
-1f	Training post
-20	Torture spike
-28	Chicken
-29	Chicken
-2b	Chicken
-2c	Spinning key
-2d	Disease spell
-2e	Chicken spell
-2f	Destroy walls spell
-30	Time bomb spell
-31	Hero gate
-56	Reveal map
-57	Resurrect creature
-58	Transfer creature
-59	Steal hero
-5a	Multiply creatures
-5b	Increase level
-5c	Make safe
-5d	Reveal hidden world
-5e	Boulder trap box
-5f	Alarm trap box
-60	Poison gas trap box
-61	Lightning trap box
-62	Word of Power trap box
-63	Lava trap box
-6f	Heart flame (red)
-71	Scavenging eye
-72	Workshop machine
-73	Flag (red)
-74	Flag (blue)
-75	Flag (green)
-76	Flag (yellow)
-77	Flagpost
-78	Heart flame (blue)
-79	Heart flame (green)
-7a	Heart flame (yellow)
-7d	Torture pit
-81	Statue
-86	Armageddon
+| Number (hex) | Item                   |
+|--------------|------------------------|
+| 2            | Torch                  |
+| 3            | Gold (500)             |
+| 4            | Temple statue          |
+| 5            | Dungeon heart          |
+| 6            | Gold (250)             |
+| 7            | Unlit torch            |
+| 8            | Statue                 |
+| 9            | Chicken                |
+| b            | Hand of evil spell     |
+| c            | Create imp spell       |
+| d            | Must obey spell        |
+| e            | Slap spell             |
+| f            | Sight of evil spell    |
+| 10           | Call to arms spell     |
+| 11           | Cave in spell          |
+| 12           | Heal creature spell    |
+| 13           | Hold audience spell    |
+| 14           | Lightning spell        |
+| 15           | Speed creature spell   |
+| 16           | Protect creature spell |
+| 17           | Conceal creature spell |
+| 1a           | Anvil                  |
+| 1b           | Prison bar             |
+| 1c           | Candlestick+candle     |
+| 1d           | Gravestone             |
+| 1e           | Statue                 |
+| 1f           | Training post          |
+| 20           | Torture spike          |
+| 28           | Chicken                |
+| 29           | Chicken                |
+| 2b           | Chicken                |
+| 2c           | Spinning key           |
+| 2d           | Disease spell          |
+| 2e           | Chicken spell          |
+| 2f           | Destroy walls spell    |
+| 30           | Time bomb spell        |
+| 31           | Hero gate              |
+| 56           | Reveal map             |
+| 57           | Resurrect creature     |
+| 58           | Transfer creature      |
+| 59           | Steal hero             |
+| 5a           | Multiply creatures     |
+| 5b           | Increase level         |
+| 5c           | Make safe              |
+| 5d           | Reveal hidden world    |
+| 5e           | Boulder trap box       |
+| 5f           | Alarm trap box         |
+| 60           | Poison gas trap box    |
+| 61           | Lightning trap box     |
+| 62           | Word of Power trap box |
+| 63           | Lava trap box          |
+| 6f           | Heart flame (red)      |
+| 71           | Scavenging eye         |
+| 72           | Workshop machine       |
+| 73           | Flag (red)             |
+| 74           | Flag (blue)            |
+| 75           | Flag (green)           |
+| 76           | Flag (yellow)          |
+| 77           | Flagpost               |
+| 78           | Heart flame (blue)     |
+| 79           | Heart flame (green)    |
+| 7a           | Heart flame (yellow)   |
+| 7d           | Torture pit            |
+| 81           | Statue                 |
+| 86           | Armageddon             |
 
 ## Creature values
 
