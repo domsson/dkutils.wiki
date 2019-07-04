@@ -20,7 +20,7 @@ In case his website ever goes down, we have all that fantastic information still
 - [Savegame](Savegame-Files) files
 - [Slab](Slab-(.slb)-Files) (.slb) files.
 - [Thing](Thing-(.tng)-Files) (.tng) files.
-- Script (.txt) files.
+- [Script](Script-(.txt)-Files) (.txt) files.
 - Version (?) (.vsn) files.
 - Animation (.wib) files.
 - RNC Format 
