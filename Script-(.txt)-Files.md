@@ -252,7 +252,7 @@ These commands are in the binary but don't appear in any of the original scripts
     ARCHER  
     BARBARIAN  
     WIZARD  
-    Timers  
+- Timers  
     TIMER0  
     TIMER1  
     TIMER2  
